@@ -2,7 +2,7 @@
 
 Exercício Prático 4 - Inteligência Artificial (UFSJ) - Profa. Érica Carvalho
 
-Integrantes do grupo: _(preencher)_
+Integrantes do grupo: Igor Luís Galo e Yuri Codreanski Collinett Guimarães
 
 ## Descrição
 
