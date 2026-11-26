@@ -1,0 +1,1 @@
+# Medidor_Estresse_Plantas
